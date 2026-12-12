@@ -16,7 +16,7 @@ public class MoviesServer {
         } catch (IOException e) {
             throw new UncheckedIOException(e);
         }
-        server.createContext("/movies", new MoviesHandler(store));
+        server.createContext("/", new MoviesHandler(store));
     }
 
     public void start() {
